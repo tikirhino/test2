@@ -1,0 +1,23 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+secrets.json
+credentials.json
+*.secret
+*.pem
+*.pfx
+*.key
+
+# Azure configuration
+local.settings.json
+
+# Terraform
+*.tfvars
+*.tfvars.json
+.terraform/
+
+# Local configuration
+appsettings.Development.json

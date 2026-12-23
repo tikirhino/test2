@@ -1,3 +1,1 @@
 clear-host
-show banana
-
